@@ -1,0 +1,95 @@
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #e4e2dd;
+    color: #212121;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 32% 65%;
+    gap: 15px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 10px;
+}
+
+.left, .right {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.box, .photo, .header, .about, .experience, .contact {
+    background-color: #ffffff;
+    border: 1px solid #bcbcbc;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.photo {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #bcbcbc;
+}
+
+h3 {
+    background-color: #a68976;
+    color: #fff;
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin: 0 0 15px 0;
+    font-weight: 500;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 45px;
+    line-height: 0.9;
+    font-weight: 800;
+}
+
+.header .job {
+    background-color: #a68976;
+    color: #fff;
+    padding: 8px 25px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.exp {
+    margin-bottom: 12px;
+}
+
+.exp p {
+    margin: 0;
+    font-weight: 500;
+}
+
+.contact {
+    grid-column: span 2;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+ul {
+    padding-left: 15px;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
